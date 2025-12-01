@@ -5,3 +5,32 @@
 }
 
 /* Start coding here */
+:root {
+  --Branding-Color: #ff7f50;
+  --Secondary-Color: cornsilk;
+  --Highlight-Color: #d2691e;
+  --Muted-Color: #a9a9a9;
+
+  --Level1: 1px;
+  --Level2: 5px;
+  --Level3: 10px;
+  --Level4: 15px;
+  --Level5: 20px;
+
+  --Small: 12px;
+  --Medium: 16px;
+  --Large: 20px;
+  --ExtraLarge: 30px;
+  --DoubleExtraLarge: 50px;
+  --TripleExtraLarge: 100px;
+}
+
+h1 {
+  color: var(--Branding-Color);
+  font-size: var(--TripleExtraLarge);
+}
+
+.introduction{
+  background-color: var(--Secondary-Color);
+  padding: var(--Level5);
+}
