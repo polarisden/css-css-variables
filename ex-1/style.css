@@ -4,4 +4,55 @@
   margin: 0;
 }
 
-/* Start coding here */
+/* CSS Variables */
+:root {
+  /* Color */
+  --color-branding: #ff7f50;
+  --color-secondary: cornsilk;
+  --color-highlight: #d2691e;
+  --color-muted: #a9a9a9;
+
+  /* Margin */
+  --margin-level-1: 1px;
+  --margin-level-2: 5px;
+  --margin-level-3: 10px;
+  --margin-level-4: 15px;
+  --margin-level-5: 20px;
+
+  /* Padding */
+  --padding-level-1: 1px;
+  --padding-level-2: 5px;
+  --padding-level-3: 10px;
+  --padding-level-4: 15px;
+  --padding-level-5: 20px;
+
+  /* Font size */
+  --font-size-sm: 12px;
+  --font-size-md: 16px;
+  --font-size-lg: 20px;
+  --font-size-xl: 30px;
+  --font-size-2xl: 60px;
+  --font-size-3xl: 100px;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #020817;
+  color: var(--color-muted);
+}
+
+.introduction {
+  background-color: var(--color-secondary);
+  padding: var(--padding-level-5);
+  margin: var(--margin-level-3);
+}
+
+.introduction h1 {
+  color: var(--color-branding);
+  font-size: var(--font-size-3xl);
+}
+
+.introduction h2 {
+  color: var(--color-highlight);
+  font-size: var(--font-size-lg);
+}
